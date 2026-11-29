@@ -1,5 +1,5 @@
 name: Contact
-description: Ask a question or get in touch with the service owner. This form is public.
+description: Ask a question or get in touch with the owner. This form is public.
 title: "Contact: "
 labels: ["contact", "triage"]
 body:
@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         **Privacy notice.** What you write here is public on GitHub. Do not include your name, contact details, or anyone else's personal details.
-        The service owner uses what you write only to reply here. You can delete your issue at any time.
+        The owner uses what you write only to reply here. You can delete your issue at any time.
   - type: textarea
     id: message
     attributes:
