@@ -64,6 +64,18 @@ class Checks(unittest.TestCase):
         self.assertLess(wf.index('fetch_activity.py'), wf.index('build_readme.py "$RUNNER_TEMP/launchpad"\n'))
         self.assertLess(wf.index('previews.py "$RUNNER_TEMP/launchpad"\n'), wf.index('build_readme.py "$RUNNER_TEMP/launchpad"\n'))
 
+    def test_owner_role_and_pages_appear_only_when_written(self):
+        # Nothing personal unless it is in owner.json: no role and no pages gives no line at all.
+        sys.path.insert(0, str(ROOT / 'tools'))
+        import build_readme
+        self.assertEqual(build_readme.owner_line({}), '')
+        line = build_readme.owner_line({'role': 'Data architect who builds',
+                                        'pages': [{'name': 'How I work', 'url': 'https://cyberdudeuk.github.io/how-i-work/'},
+                                                  {'name': 'Elsewhere', 'url': 'https://example.com/'}]})
+        self.assertIn('**Data architect who builds**', line)
+        self.assertIn('[How I work](https://cyberdudeuk.github.io/how-i-work/)', line)
+        self.assertNotIn('example.com', line)
+
     def test_new_project_without_a_preview_gets_no_broken_image(self):
         # P-03: a project merged into the launchpad before its preview image exists must not show a broken image.
         sys.path.insert(0, str(ROOT / 'tools'))

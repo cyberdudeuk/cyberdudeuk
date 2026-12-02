@@ -110,6 +110,15 @@ def areas(d):
     return ' · '.join(f'{c["label"]} ({count[c["id"]]})' for c in d['categories'] if count[c['id']])
 
 
+def owner_line(owner):
+    """The owner's role and own pages (owner.json "role" and "pages"), as one line under the about text. Empty when the
+    owner has written neither, so nothing personal appears unless it is in owner.json."""
+    bits = [f'**{owner["role"]}**'] if owner.get('role') else []
+    bits += [f'[{pg["name"]}]({pg["url"]})' for pg in owner.get('pages', [])
+             if pg.get('name') and str(pg.get('url', '')).startswith('https://cyberdudeuk.github.io/')]
+    return ('\n' + ' · '.join(bits) + '\n') if bits else ''
+
+
 def readme():
     d, owner = load()
     act = activity()
@@ -128,7 +137,7 @@ def readme():
 </p>
 
 {owner["about"]}
-
+{owner_line(owner)}
 <!-- TODO(owner): one or two sentences in your own voice about why you build these — the work, the public-good motive,
      what you want people to do next. Kept blank on purpose: owner.json says nothing personal is published unless you write it. -->
 
