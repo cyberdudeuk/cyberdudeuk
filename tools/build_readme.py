@@ -119,6 +119,48 @@ def owner_line(owner):
     return ('\n' + ' · '.join(bits) + '\n') if bits else ''
 
 
+def _mm(text):
+    """Text safe inside a quoted Mermaid label: no quotes, brackets or pipes that would end the label early."""
+    for a, b in (('"', "'"), ('[', '('), (']', ')'), ('|', '/'), ('<', ''), ('>', ''), ('#', '')):
+        text = text.replace(a, b)
+    return text
+
+
+def site_map(d, owner, site):
+    """How the profile, launchpad, pages, notes and projects link to each other, drawn as a Mermaid diagram that GitHub
+    renders. Built from the same data as the rest of the README, so a new project or page appears here automatically."""
+    lines = ['```mermaid', 'flowchart LR',
+             '  gh["GitHub profile<br/>github.com/cyberdudeuk"]',
+             f'  pgw["{_mm(owner["site_name"])}<br/>the launchpad"]',
+             '  gh -->|introduces| pgw']
+    for i, pg in enumerate(owner.get('pages', [])):
+        if str(pg.get('url', '')).startswith(LAUNCHPAD):
+            lines += [f'  page{i}["{_mm(pg["name"])}"]', f'  pgw -->|own page| page{i}', f'  gh -->|links| page{i}']
+    f = site / 'data' / 'posts.json'
+    n_notes = len(json.loads(f.read_text(encoding='utf-8')).get('posts', [])) if f.exists() else 0
+    lines += [f'  notes["Notes and feed<br/>{n_notes} notes"]', '  pgw -->|publishes| notes',
+              '  board["Project board"]', '  pgw -->|tracks status on| board',
+              '  elsewhere["DEV · ORCID · LinkedIn · Mastodon · Substack · Zenodo"]',
+              '  pgw <-.->|rel=me, both ways| elsewhere', '  notes -.->|copied to DEV| elsewhere']
+    used = {p['category'] for p in d['projects']}
+    for c in d['categories']:
+        if c['id'] not in used:
+            continue
+        lines.append(f'  subgraph cat_{c["id"]}["{_mm(c["label"])}"]')
+        for p in d['projects']:
+            if p['category'] == c['id']:
+                lines.append(f'    p_{p["id"].replace("-", "_")}["{_mm(p["name"])}"]')
+        lines.append('  end')
+        lines.append(f'  pgw --> cat_{c["id"]}')
+    lines += ['  classDef hub fill:#0b6e61,color:#ffffff,stroke:#06463e',
+              '  classDef own fill:#fbefdb,color:#13202b,stroke:#8a4500',
+              '  class gh,pgw hub', '```']
+    own = ',' .join(f'page{i}' for i, pg in enumerate(owner.get('pages', [])) if str(pg.get('url', '')).startswith(LAUNCHPAD))
+    if own:
+        lines.insert(-1, f'  class {own} own')
+    return '\n'.join(lines)
+
+
 def readme():
     d, owner = load()
     act = activity()
@@ -148,6 +190,13 @@ def readme():
 ## Where else to start
 
 {ways_in(d)}
+
+## How it all fits together
+
+Every page that makes up this profile, the launchpad and the project showcase, and how each one leads to the next.
+Solid arrows are links you can follow, and the launchpad lists every project group; dotted arrows are copies and two-way profile links.
+
+{site_map(d, owner, SITE)}
 
 ## Projects
 
