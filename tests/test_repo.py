@@ -76,6 +76,21 @@ class Checks(unittest.TestCase):
         self.assertIn('[How I work](https://cyberdudeuk.github.io/how-i-work/)', line)
         self.assertNotIn('example.com', line)
 
+    def test_site_map_draws_every_project_and_page(self):
+        # The site map is built from the data, so every project and owner page must be a node, and no label may break
+        # the Mermaid syntax (a quote or bracket in a name would end the label early).
+        sys.path.insert(0, str(ROOT / 'tools'))
+        import build_readme
+        d = {'categories': [{'id': 'a', 'label': 'Area [one]'}, {'id': 'b', 'label': 'Empty'}],
+             'projects': [{'id': 'x-y', 'category': 'a', 'name': 'Say "hi" | now'}]}
+        owner = {'site_name': 'Site', 'pages': [{'name': 'How I work', 'url': 'https://cyberdudeuk.github.io/how-i-work/'}]}
+        out = build_readme.site_map(d, owner, ROOT / 'no-such-site')
+        self.assertIn('p_x_y["Say \'hi\' / now"]', out)
+        self.assertIn('page0["How I work"]', out)
+        self.assertIn('subgraph cat_a["Area (one)"]', out)
+        self.assertNotIn('cat_b', out)
+        self.assertTrue(out.startswith('```mermaid') and out.endswith('```'))
+
     def test_new_project_without_a_preview_gets_no_broken_image(self):
         # P-03: a project merged into the launchpad before its preview image exists must not show a broken image.
         sys.path.insert(0, str(ROOT / 'tools'))

@@ -13,6 +13,8 @@
 
 Projects from the cyberdudeuk GitHub account, most of them about data and AI in UK public services, plus some personal work. Each project is built in the open, checked automatically before it is published, and says plainly what it is and is not.
 
+**Data architect who builds** · [How I work: from blueprints to builds](https://cyberdudeuk.github.io/how-i-work/)
+
 <!-- TODO(owner): one or two sentences in your own voice about why you build these — the work, the public-good motive,
      what you want people to do next. Kept blank on purpose: owner.json says nothing personal is published unless you write it. -->
 
@@ -28,7 +30,7 @@ Projects from the cyberdudeuk GitHub account, most of them about data and AI in 
 
 <table>
 <tr><th width="40%">Latest releases</th><th width="35%">Latest notes</th><th width="25%">Working on</th></tr>
-<tr><td valign="top"><a href="https://github.com/cyberdudeuk/legacy-technology-observatory/releases/tag/v3.2.1">Legacy Technology Observatory 3.2.1</a> · 2026-11-24<br><a href="https://github.com/cyberdudeuk/dcat-ap-uk/releases/tag/v1.3.0-rc.1">DCAT-AP-UK v1.3.0-rc.1</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/dam-capability-playbooks/releases/tag/v1.16.0">Data Asset Management capability playbooks 1.16.0: everything you need to adopt the DAM Policy</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/ndl-pubsec-mcp/releases/tag/v0.4.0">NDL PubSec MCP 0.4.0: independent prototype and a rebuilt website</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/releases/tag/kit-2026-11-17">UK Youth Parliament: Amplify portal Campaign kit: graphics pack (kit-2026-11-17)</a> · 2026-11-17</td><td valign="top"><a href="https://dev.to/cyberdudeuk/looking-for-users-and-contributors-three-open-public-good-projects-aiming-for-the-openuk-awards-dk2">Looking for users and contributors: three open public-good projects, aiming for the OpenUK Awards</a> · 2026-11-30<br><a href="https://dev.to/cyberdudeuk/mapping-the-old-technology-behind-uk-public-services-4n4">Mapping the old technology behind UK public services</a> · 2026-11-24<br><a href="https://cyberdudeuk.github.io/notes/one-home-for-my-open-work.html">One home for my open work, and where else to find it</a> · 2026-11-19<br><a href="https://cyberdudeuk.github.io/feed.xml">Feed</a> · <a href="https://cyberdudeuk.github.io/#notes">All notes</a></td><td valign="top"><a href="https://github.com/users/cyberdudeuk/projects/4">Public Good Works board</a>: every project with its status, set from its activity, and a weekly status update.</td></tr>
+<tr><td valign="top"><a href="https://github.com/cyberdudeuk/legacy-technology-observatory/releases/tag/v3.2.1">Legacy Technology Observatory 3.2.1</a> · 2026-11-24<br><a href="https://github.com/cyberdudeuk/dcat-ap-uk/releases/tag/v1.3.0-rc.1">DCAT-AP-UK v1.3.0-rc.1</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/dam-capability-playbooks/releases/tag/v1.16.0">Data Asset Management capability playbooks 1.16.0: everything you need to adopt the DAM Policy</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/ndl-pubsec-mcp/releases/tag/v0.4.0">NDL PubSec MCP 0.4.0: independent prototype and a rebuilt website</a> · 2026-11-20<br><a href="https://github.com/cyberdudeuk/uk-youth-parliament-amplify/releases/tag/kit-2026-11-17">UK Youth Parliament: Amplify portal Campaign kit: graphics pack (kit-2026-11-17)</a> · 2026-11-17</td><td valign="top"><a href="https://cyberdudeuk.github.io/notes/blueprints-to-builds.html">From blueprints to builds: how I work, and a learning plan you can borrow</a> · 2026-12-02<br><a href="https://dev.to/cyberdudeuk/looking-for-users-and-contributors-three-open-public-good-projects-aiming-for-the-openuk-awards-dk2">Looking for users and contributors: three open public-good projects, aiming for the OpenUK Awards</a> · 2026-11-30<br><a href="https://dev.to/cyberdudeuk/mapping-the-old-technology-behind-uk-public-services-4n4">Mapping the old technology behind UK public services</a> · 2026-11-24<br><a href="https://cyberdudeuk.github.io/feed.xml">Feed</a> · <a href="https://cyberdudeuk.github.io/#notes">All notes</a></td><td valign="top"><a href="https://github.com/users/cyberdudeuk/projects/4">Public Good Works board</a>: every project with its status, set from its activity, and a weekly status update.</td></tr>
 </table>
 
 ## Where else to start
@@ -38,6 +40,83 @@ Projects from the cyberdudeuk GitHub account, most of them about data and AI in 
 | **New to the topic** | [GitHub Repos Asset Catalogue](https://cyberdudeuk.github.io/github-repos-asset-catalogue/) · [AI Capability Governance and Implementation](https://cyberdudeuk.github.io/ai-capability-governance/) · [Plainspoken](https://cyberdudeuk.github.io/plainspoken/) |
 | **Doing the work day to day** | [Data Asset Management capability playbooks](https://cyberdudeuk.github.io/dam-capability-playbooks/) · [Public Sector Data Quality Commons](https://cyberdudeuk.github.io/dq-commons/) · [AI Capability Governance and Implementation](https://cyberdudeuk.github.io/ai-capability-governance/) |
 | **Building, assuring or reusing** | [DCAT-AP-UK](https://cyberdudeuk.github.io/dcat-ap-uk/) · [The Knowledge Web](https://cyberdudeuk.github.io/knowledge-web/dist/the-web.html) · [NDL PubSec MCP](https://cyberdudeuk.github.io/ndl-pubsec-mcp/) |
+
+## How it all fits together
+
+Every page that makes up this profile, the launchpad and the project showcase, and how each one leads to the next.
+Solid arrows are links you can follow, and the launchpad lists every project group; dotted arrows are copies and two-way profile links.
+
+```mermaid
+flowchart LR
+  gh["GitHub profile<br/>github.com/cyberdudeuk"]
+  pgw["Public Good Works<br/>the launchpad"]
+  gh -->|introduces| pgw
+  page0["How I work: from blueprints to builds"]
+  pgw -->|own page| page0
+  gh -->|links| page0
+  notes["Notes and feed<br/>5 notes"]
+  pgw -->|publishes| notes
+  board["Project board"]
+  pgw -->|tracks status on| board
+  elsewhere["DEV · ORCID · LinkedIn · Mastodon · Substack · Zenodo"]
+  pgw <-.->|rel=me, both ways| elsewhere
+  notes -.->|copied to DEV| elsewhere
+  subgraph cat_ai["AI governance"]
+    p_ai_capability_governance["AI Capability Governance and Implementation"]
+  end
+  pgw --> cat_ai
+  subgraph cat_standards["Data standards and metadata"]
+    p_dcat_ap_uk["DCAT-AP-UK"]
+  end
+  pgw --> cat_standards
+  subgraph cat_data["Data management and quality"]
+    p_dam_capability_playbooks["Data Asset Management capability playbooks"]
+    p_dam_policy_explorer["DAM Policy Explorer"]
+    p_dq_commons["Public Sector Data Quality Commons"]
+  end
+  pgw --> cat_data
+  subgraph cat_government["Open government and public bodies"]
+    p_opengovernment_uk["OpenGovernment UK"]
+  end
+  pgw --> cat_government
+  subgraph cat_business["Starting and running a business"]
+    p_start_a_business_uk["Starting a business in the UK"]
+  end
+  pgw --> cat_business
+  subgraph cat_reuse["Finding and reusing code"]
+    p_github_repos_asset_catalogue["GitHub Repos Asset Catalogue"]
+    p_legacy_technology_observatory["Legacy Technology Observatory"]
+    p_pubsec_tech_hub["Public Sector Tech Hub"]
+  end
+  pgw --> cat_reuse
+  subgraph cat_knowledge["Knowledge mapping"]
+    p_knowledge_web["The Knowledge Web"]
+  end
+  pgw --> cat_knowledge
+  subgraph cat_skills["Skills and development"]
+    p_plainspoken["Plainspoken"]
+    p_awards_and_recognition_hub["Awards and Recognition Hub"]
+  end
+  pgw --> cat_skills
+  subgraph cat_community["Community and heritage"]
+    p_black_mixed_heritage["Black History and Heritage Hub"]
+  end
+  pgw --> cat_community
+  subgraph cat_youth["Youth voice"]
+    p_uk_youth_parliament_amplify["UK Youth Parliament: Amplify portal"]
+    p_young_person_360["Young Person 360º: before the label"]
+    p_earning_learning_training["Earning, learning and training"]
+  end
+  pgw --> cat_youth
+  subgraph cat_experiments["Experiments"]
+    p_ndl_pubsec_mcp["NDL PubSec MCP"]
+  end
+  pgw --> cat_experiments
+  classDef hub fill:#0b6e61,color:#ffffff,stroke:#06463e
+  classDef own fill:#fbefdb,color:#13202b,stroke:#8a4500
+  class gh,pgw hub
+  class page0 own
+```
 
 ## Projects
 
