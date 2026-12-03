@@ -159,4 +159,4 @@ flowchart LR
 
 <p align="center"><a href="https://cyberdudeuk.github.io/"><img src="assets/qr.svg" alt="QR code for https://cyberdudeuk.github.io/" width="96"></a>
 &nbsp;&nbsp;<a href="https://cyberdudeuk.github.io/"><img src="assets/barcode.svg" alt="Barcode encoding https://cyberdudeuk.github.io/" height="72"></a><br>
-<sub>Public Good Works · https://cyberdudeuk.github.io/ · last change 2026-12-02 · register v1.4.0</sub></p>
+<sub>Public Good Works · https://cyberdudeuk.github.io/ · last change 2026-12-03 · register v1.4.0</sub></p>
