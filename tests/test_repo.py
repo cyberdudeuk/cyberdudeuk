@@ -41,9 +41,10 @@ class Checks(unittest.TestCase):
     def test_readme_links_each_public_profile(self):
         # P-04: profiles shown in the GitHub sidebar must also be linked from the README badges.
         readme = (ROOT / 'README.md').read_text(encoding='utf-8')
-        for url in ('https://orcid.org/0009-0000-5880-7219', 'https://dev.to/cyberdudeuk',
-                    'https://www.linkedin.com/in/emanuel'):  # P-06
+        for url in ('https://orcid.org/0009-0000-5880-7219', 'https://dev.to/cyberdudeuk'):
             self.assertIn(f'<a href="{url}">', readme, url)
+        # P-10: LinkedIn removed from the public README on privacy grounds (8 Dec 2026).
+        self.assertNotIn('linkedin.com', readme)
 
     def test_every_readme_image_is_wrapped_in_a_link(self):
         # P-02: GitHub links any unwrapped <img> to its own camo-proxied source, so an unlinked badge

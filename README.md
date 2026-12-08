@@ -5,7 +5,6 @@
 <a href="https://cyberdudeuk.github.io/"><img alt="Launchpad: Public Good Works" src="https://img.shields.io/badge/launchpad-Public_Good_Works-0b6e61?style=for-the-badge"></a>
 <a href="https://orcid.org/0009-0000-5880-7219"><img alt="ORCID iD" src="https://img.shields.io/badge/ORCID-0009--0000--5880--7219-a6ce39?style=for-the-badge&logo=orcid&logoColor=white"></a>
 <a href="https://dev.to/cyberdudeuk"><img alt="DEV Community: @cyberdudeuk" src="https://img.shields.io/badge/DEV-@cyberdudeuk-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/emanuel"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-profile-0a66c2?style=for-the-badge"></a>
 <a href="https://cyberdudeuk.github.io/#notes"><img alt="Notes and feed" src="https://img.shields.io/badge/notes-read_and_subscribe-b35c00?style=for-the-badge"></a>
 <a href="https://github.com/users/cyberdudeuk/projects/4"><img alt="Project board: status of every project" src="https://img.shields.io/badge/board-project_status-6f42c1?style=for-the-badge"></a>
 <a href="#projects"><img alt="19 public projects, 19 with a live site" src="https://img.shields.io/badge/projects-19_public_·_19_live-1d70b8?style=for-the-badge"></a>
@@ -58,7 +57,7 @@ flowchart LR
   pgw -->|publishes| notes
   board["Project board"]
   pgw -->|tracks status on| board
-  elsewhere["DEV · ORCID · LinkedIn · Mastodon · Substack · Zenodo"]
+  elsewhere["DEV · ORCID · Mastodon · Substack · Zenodo"]
   pgw <-.->|rel=me, both ways| elsewhere
   notes -.->|copied to DEV| elsewhere
   subgraph cat_ai["AI governance"]

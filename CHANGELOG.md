@@ -1,5 +1,10 @@
 # Changelog
 
+## 8 December 2026: LinkedIn link removed
+
+- The README no longer carries a LinkedIn badge or names LinkedIn among the profiles, on privacy grounds (P-10).
+  The test that required the badge now checks that no LinkedIn link is published.
+
 
 
 ## 22 November 2026: every project has a current preview card

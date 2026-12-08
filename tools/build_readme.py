@@ -16,7 +16,6 @@ LAUNCHPAD = 'https://cyberdudeuk.github.io/'
 CONTACT = 'https://github.com/cyberdudeuk/cyberdudeuk.github.io/issues/new?template=contact.yml'
 ORCID = 'https://orcid.org/0009-0000-5880-7219'
 DEV = 'https://dev.to/cyberdudeuk'
-LINKEDIN = 'https://www.linkedin.com/in/emanuel'
 NOTES = LAUNCHPAD + '#notes'
 FEED = LAUNCHPAD + 'feed.xml'
 BOARD = 'https://github.com/users/cyberdudeuk/projects/4'
@@ -140,7 +139,7 @@ def site_map(d, owner, site):
     n_notes = len(json.loads(f.read_text(encoding='utf-8')).get('posts', [])) if f.exists() else 0
     lines += [f'  notes["Notes and feed<br/>{n_notes} notes"]', '  pgw -->|publishes| notes',
               '  board["Project board"]', '  pgw -->|tracks status on| board',
-              '  elsewhere["DEV · ORCID · LinkedIn · Mastodon · Substack · Zenodo"]',
+              '  elsewhere["DEV · ORCID · Mastodon · Substack · Zenodo"]',
               '  pgw <-.->|rel=me, both ways| elsewhere', '  notes -.->|copied to DEV| elsewhere']
     used = {p['category'] for p in d['projects']}
     for c in d['categories']:
@@ -172,7 +171,6 @@ def readme():
 <a href="{LAUNCHPAD}"><img alt="Launchpad: {owner['site_name']}" src="https://img.shields.io/badge/launchpad-{owner['site_name'].replace(' ', '_')}-0b6e61?style=for-the-badge"></a>
 <a href="{ORCID}"><img alt="ORCID iD" src="https://img.shields.io/badge/ORCID-0009--0000--5880--7219-a6ce39?style=for-the-badge&logo=orcid&logoColor=white"></a>
 <a href="{DEV}"><img alt="DEV Community: @cyberdudeuk" src="https://img.shields.io/badge/DEV-@cyberdudeuk-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white"></a>
-<a href="{LINKEDIN}"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-profile-0a66c2?style=for-the-badge"></a>
 <a href="{NOTES}"><img alt="Notes and feed" src="https://img.shields.io/badge/notes-read_and_subscribe-b35c00?style=for-the-badge"></a>
 <a href="{BOARD}"><img alt="Project board: status of every project" src="https://img.shields.io/badge/board-project_status-6f42c1?style=for-the-badge"></a>
 <a href="#projects"><img alt="{len(d['projects'])} public projects, {live} with a live site" src="https://img.shields.io/badge/projects-{len(d['projects'])}_public_·_{live}_live-1d70b8?style=for-the-badge"></a>
