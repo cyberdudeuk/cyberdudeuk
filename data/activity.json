@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "releases": [
   {
    "project": "Legacy Technology Observatory",
@@ -11,13 +11,13 @@
    "project": "DCAT-AP-UK",
    "release": "v1.3.0-rc.1",
    "date": "2026-11-20",
-   "url": "https://github.com/cyberdudeuk/dcat-ap-uk/releases/tag/v1.3.0-rc.1"
+   "url": "https://github.com/gds-dtx/dcat-ap-uk/releases/tag/v1.3.0-rc.1"
   },
   {
    "project": "Data Asset Management capability playbooks",
    "release": "1.16.0: everything you need to adopt the DAM Policy",
    "date": "2026-11-20",
-   "url": "https://github.com/cyberdudeuk/dam-capability-playbooks/releases/tag/v1.16.0"
+   "url": "https://github.com/gds-dtx/dam-capability-playbooks/releases/tag/v1.16.0"
   },
   {
    "project": "NDL PubSec MCP",
@@ -39,7 +39,7 @@
   }
  ],
  "last_change": {
-  "project": "AI Capability Governance and Implementation",
-  "date": "2026-12-08"
+  "project": "Public Good Works launchpad",
+  "date": "2026-12-09"
  }
 }
