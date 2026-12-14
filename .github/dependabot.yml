@@ -6,3 +6,6 @@ updates:
     schedule: {interval: weekly, day: monday, time: "05:53", timezone: Europe/London}
     labels: [dependencies]
     commit-message: {prefix: "deps"}
+    # P-10: CodeQL init and analyze must move together, or the scan refuses to run (Dependabot #16, #17).
+    groups:
+      codeql: {patterns: ["github/codeql-action*"]}
