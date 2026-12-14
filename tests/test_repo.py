@@ -15,6 +15,8 @@ P-08: DAM Policy Explorer and OpenGovernment UK were listed with no preview card
       tools/previews.py now makes them and the refresh routine runs it (22 Nov 2026).
 P-09: hand-made cards went stale (Data Quality Commons still said "OGL v3.0 content"); each card's inputs are fingerprinted
       and a card is remade when they change (22 Nov 2026).
+P-10: Dependabot raised CodeQL init and analyze updates as separate pull requests (#16, #17), so each left the two
+      steps on different versions and the scan refused to run; they must share one commit and one group (14 Dec 2026).
 """
 import json
 import re
@@ -106,6 +108,13 @@ class Checks(unittest.TestCase):
     def test_code_scanning_and_security_policy_exist(self):
         self.assertTrue((WF / 'codeql.yml').exists())
         self.assertIn('Report a vulnerability', (ROOT / 'SECURITY.md').read_text(encoding='utf-8'))
+
+
+    def test_codeql_steps_share_one_version_and_update_together(self):
+        pins = set(re.findall(r'github/codeql-action/[\w-]+@([0-9a-f]{40})', (WF / 'codeql.yml').read_text(encoding='utf-8')))
+        self.assertEqual(len(pins), 1, pins)
+        self.assertRegex((ROOT / '.github' / 'dependabot.yml').read_text(encoding='utf-8'),
+                         r'groups:\s*\n\s+codeql:\s*\{patterns:\s*\["github/codeql-action\*"\]\}')
 
 
 class Previews(unittest.TestCase):
