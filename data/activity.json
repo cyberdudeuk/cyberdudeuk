@@ -1,23 +1,11 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-24",
  "releases": [
   {
    "project": "Legacy Technology Observatory",
    "release": "3.2.1",
    "date": "2026-11-24",
    "url": "https://github.com/cyberdudeuk/legacy-technology-observatory/releases/tag/v3.2.1"
-  },
-  {
-   "project": "DCAT-AP-UK",
-   "release": "v1.3.0-rc.1",
-   "date": "2026-11-20",
-   "url": "https://github.com/gds-dtx/dcat-ap-uk/releases/tag/v1.3.0-rc.1"
-  },
-  {
-   "project": "Data Asset Management capability playbooks",
-   "release": "1.16.0: everything you need to adopt the DAM Policy",
-   "date": "2026-11-20",
-   "url": "https://github.com/gds-dtx/dam-capability-playbooks/releases/tag/v1.16.0"
   },
   {
    "project": "NDL PubSec MCP",
@@ -36,10 +24,22 @@
    "release": "3.1.0",
    "date": "2026-11-15",
    "url": "https://github.com/cyberdudeuk/ai-capability-governance/releases/tag/v3.1.0"
+  },
+  {
+   "project": "Public Sector Data Quality Commons",
+   "release": "2.15.0",
+   "date": "2026-11-15",
+   "url": "https://github.com/cyberdudeuk/dq-commons/releases/tag/v2.15.0"
+  },
+  {
+   "project": "The Knowledge Web",
+   "release": "3.8.0",
+   "date": "2026-11-15",
+   "url": "https://github.com/cyberdudeuk/knowledge-web/releases/tag/v3.8.0"
   }
  ],
  "last_change": {
-  "project": "Public Sector Data Quality Commons",
-  "date": "2026-12-21"
+  "project": "AI Capability Governance and Implementation",
+  "date": "2026-12-24"
  }
 }
